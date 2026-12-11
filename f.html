@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>P2P Drop</title>
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.js"></script>
+<style>
+  :root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+  body { max-width: 520px; margin: 0 auto; padding: 16px; }
+  button { font: inherit; padding: 10px 14px; margin: 4px 4px 4px 0; border-radius: 8px; border: 1px solid #888; background: none; color: inherit; }
+  .primary { background: #2563eb; border-color: #2563eb; color: #fff; }
+  textarea { width: 100%; height: 64px; box-sizing: border-box; font: 12px ui-monospace, monospace; }
+  canvas, video { display: block; width: 100%; max-width: 300px; margin: 8px auto; border-radius: 8px; }
+  canvas { image-rendering: pixelated; }
+  .hidden { display: none !important; }
+  #status { opacity: .75; margin-bottom: 12px; }
+  #drop { display: block; border: 2px dashed #888; border-radius: 12px; padding: 32px; text-align: center; cursor: pointer; }
+  #drop.over { border-color: #2563eb; }
+  .item { margin: 12px 0; font-size: 14px; word-break: break-all; }
+  progress { width: 100%; }
+</style>
+</head>
+<body>
+<h2>P2P Drop</h2>
+<div id="status">Not connected</div>
+
+<video id="cam" class="hidden" playsinline muted></video>
+<button id="stopScan" class="hidden">Cancel scan</button>
+
+<section id="home">
+  <button class="primary" id="startBtn">Create invite</button>
+  <button id="joinBtn">Join</button>
+</section>
+
+<section id="host" class="hidden">
+  <h3>1. Other device scans this</h3>
+  <canvas id="offerQr"></canvas>
+  <button id="copyOffer">Copy link</button>
+  <button id="shareOffer" class="hidden">Share link</button>
+  <h3>2. Scan or paste their reply</h3>
+  <button id="scanAnswer">Scan reply</button>
+  <textarea id="answerIn" placeholder="…or paste reply code"></textarea>
+  <button class="primary" id="connectBtn">Connect</button>
+</section>
+
+<section id="join" class="hidden">
+  <div id="joinIn">
+    <h3>Scan or paste the invite</h3>
+    <button id="scanOffer">Scan invite</button>
+    <textarea id="offerIn" placeholder="…or paste invite link/code"></textarea>
+    <button class="primary" id="acceptBtn">Continue</button>
+  </div>
+  <div id="joinOut" class="hidden">
+    <h3>Show this to the first device</h3>
+    <canvas id="answerQr"></canvas>
+    <button id="copyAnswer">Copy reply code</button>
+  </div>
+</section>
+
+<section id="xfer" class="hidden">
+  <label id="drop">Tap to pick files (or drop them here)
+    <input type="file" id="files" multiple hidden>
+  </label>
+  <div id="list"></div>
+</section>
+
+<script>
+const $ = id => document.getElementById(id);
+const show = (id, on = true) => $(id).classList.toggle('hidden', !on);
+const setStatus = t => { $('status').textContent = t; };
+const ICE = { iceServers: [{ urls: 'stun:stun.l.google.com:19302' }] };
+const CHUNK = 64 * 1024, HIGH_WATER = 4 << 20;
+let pc, dc;
+
+/* ---------- compact signaling code ----------
+   Full SDP is ~1-2KB (dense QR). We keep only the fields that matter
+   and rebuild a minimal SDP on the other side. */
+const SETUP = { actpass: 'x', active: 'a', passive: 'p' };
+const SETUP_R = { x: 'actpass', a: 'active', p: 'passive' };
+const TYP = { h: 'host', s: 'srflx', p: 'prflx', r: 'relay' };
+const PREF = { h: 126, p: 110, s: 100, r: 0 };
+
+function encode({ type, sdp }) {
+  const attr = k => (sdp.match(new RegExp(`^a=${k}:(.*)$`, 'm')) || [])[1]?.trim();
+  const fp = attr('fingerprint').split(' ')[1].split(':').map(h => parseInt(h, 16));
+  const cands = new Set();
+  for (const [, comp, proto, ip, port, typ] of sdp.matchAll(/^a=candidate:\S+ (\d) (\S+) \d+ (\S+) (\d+) typ (\w+)/gm))
+    if (comp === '1' && proto.toLowerCase() === 'udp') cands.add(typ[0] + ip + '_' + port);
+  return [
+    type[0], attr('ice-ufrag'), attr('ice-pwd'),
+    btoa(String.fromCharCode(...fp)).replace(/=+$/, ''),
+    attr('mid'), SETUP[attr('setup')], [...cands].join(',')
+  ].join('~');
+}
+
+function decode(code) {
+  code = code.trim();
+  if (code.includes('#')) code = code.slice(code.indexOf('#') + 1);
+  try { code = decodeURIComponent(code); } catch {}
+  const [t, ufrag, pwd, fpB64, mid, s, c = ''] = code.split('~');
+  if (!['o', 'a'].includes(t) || !SETUP_R[s] || !fpB64) throw new Error("That doesn't look like a valid code.");
+  const fp = [...atob(fpB64)].map(ch => ch.charCodeAt(0).toString(16).padStart(2, '0').toUpperCase()).join(':');
+  const cands = c ? c.split(',').map((x, i) => {
+    const j = x.lastIndexOf('_');
+    const prio = PREF[x[0]] * 2 ** 24 + (65535 - i) * 2 ** 8 + 255;
+    return `a=candidate:${i + 1} 1 udp ${prio} ${x.slice(1, j)} ${x.slice(j + 1)} typ ${TYP[x[0]]}`;
+  }) : [];
+  const sdp = [
+    'v=0', 'o=- 1 2 IN IP4 127.0.0.1', 's=-', 't=0 0', `a=group:BUNDLE ${mid}`,
+    'm=application 9 UDP/DTLS/SCTP webrtc-datachannel', 'c=IN IP4 0.0.0.0',
+    `a=ice-ufrag:${ufrag}`, `a=ice-pwd:${pwd}`, `a=fingerprint:sha-256 ${fp}`,
+    `a=setup:${SETUP_R[s]}`, `a=mid:${mid}`, 'a=sctp-port:5000', 'a=max-message-size:262144',
+    ...cands, ''
+  ].join('\r\n');
+  return { type: t === 'o' ? 'offer' : 'answer', sdp };
+}
+
+/* ---------- QR draw + scan ---------- */
+function drawQr(canvas, text) {
+  const qr = qrcode(0, 'L');
+  qr.addData(text);
+  qr.make();
+  const n = qr.getModuleCount(), m = 4, s = 8;
+  canvas.width = canvas.height = (n + m * 2) * s;
+  const ctx = canvas.getContext('2d');
+  ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, canvas.width, canvas.height);
+  ctx.fillStyle = '#000';
+  for (let r = 0; r < n; r++) for (let c = 0; c < n; c++)
+    if (qr.isDark(r, c)) ctx.fillRect((c + m) * s, (r + m) * s, s, s);
+}
+
+let scanStream, scanTimer;
+async function scan(onCode) {
+  stopScan();
+  if (typeof jsQR === 'undefined') return alert('QR scanner failed to load — paste the code instead.');
+  try {
+    scanStream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment', width: { ideal: 1280 } } });
+  } catch (e) { return alert('Camera unavailable: ' + e.message); }
+  const video = $('cam');
+  show('cam'); show('stopScan');
+  video.srcObject = scanStream;
+  await video.play();
+  const cv = document.createElement('canvas');
+  const ctx = cv.getContext('2d', { willReadFrequently: true });
+  scanTimer = setInterval(() => {
+    if (video.readyState < 2) return;
+    cv.width = video.videoWidth; cv.height = video.videoHeight;
+    ctx.drawImage(video, 0, 0);
+    const img = ctx.getImageData(0, 0, cv.width, cv.height);
+    const hit = jsQR(img.data, img.width, img.height, { inversionAttempts: 'dontInvert' });
+    if (hit?.data) { stopScan(); onCode(hit.data); }
+  }, 200);
+}
+function stopScan() {
+  clearInterval(scanTimer);
+  scanStream?.getTracks().forEach(t => t.stop());
+  scanStream = null;
+  show('cam', false); show('stopScan', false);
+}
+$('stopScan').onclick = stopScan;
+
+async function copy(text, btn) {
+  try {
+    await navigator.clipboard.writeText(text);
+    const old = btn.textContent; btn.textContent = 'Copied!';
+    setTimeout(() => { btn.textContent = old; }, 1500);
+  } catch { prompt('Copy this:', text); }
+}
+
+/* ---------- peer connection ---------- */
+function newPeer() {
+  pc = new RTCPeerConnection(ICE);
+  pc.oniceconnectionstatechange = () => {
+    const s = pc.iceConnectionState;
+    if (s === 'checking') setStatus('Connecting…');
+    if (s === 'disconnected') setStatus('Connection dropped…');
+    if (s === 'failed') setStatus("Couldn't connect ❌ (strict NAT/firewall — try same Wi-Fi)");
+  };
+  pc.ondatachannel = e => setupChannel(e.channel);
+}
+
+function waitForIce() {
+  return new Promise(res => {
+    if (pc.iceGatheringState === 'complete') return res();
+    const done = () => { clearTimeout(t); res(); };
+    const t = setTimeout(done, 3000);
+    pc.addEventListener('icegatheringstatechange', () => pc.iceGatheringState === 'complete' && done());
+  });
+}
+
+// Host
+$('startBtn').onclick = async () => {
+  show('home', false); show('host');
+  setStatus('Gathering network info…');
+  newPeer();
+  setupChannel(pc.createDataChannel('files', { ordered: true }));
+  await pc.setLocalDescription(await pc.createOffer());
+  await waitForIce();
+  const code = encode(pc.localDescription);
+  const link = location.protocol.startsWith('http') ? location.origin + location.pathname + '#' + code : code;
+  drawQr($('offerQr'), link);
+  $('copyOffer').onclick = () => copy(link, $('copyOffer'));
+  if (navigator.share) {
+    show('shareOffer');
+    $('shareOffer').onclick = () => navigator.share({ url: link }).catch(() => {});
+  }
+  setStatus('Waiting for reply…');
+};
+
+async function acceptAnswer(code) {
+  try {
+    const desc = decode(code);
+    if (desc.type !== 'answer') throw new Error("That's an invite, not a reply code.");
+    if (pc.signalingState !== 'have-local-offer') return;
+    await pc.setRemoteDescription(desc);
+    setStatus('Connecting…');
+  } catch (e) { alert(e.message); }
+}
+$('connectBtn').onclick = () => acceptAnswer($('answerIn').value);
+$('scanAnswer').onclick = () => scan(acceptAnswer);
+
+// Join
+async function acceptOffer(code) {
+  try {
+    const desc = decode(code);
+    if (desc.type !== 'offer') throw new Error("That's a reply code, not an invite.");
+    if (pc) return;
+    show('home', false); show('join'); show('joinIn', false); show('joinOut');
+    setStatus('Gathering network info…');
+    newPeer();
+    await pc.setRemoteDescription(desc);
+    await pc.setLocalDescription(await pc.createAnswer());
+    await waitForIce();
+    const reply = encode(pc.localDescription);
+    drawQr($('answerQr'), reply);
+    $('copyAnswer').onclick = () => copy(reply, $('copyAnswer'));
+    setStatus('Waiting for the other device…');
+  } catch (e) { alert(e.message); }
+}
+$('joinBtn').onclick = () => { show('home', false); show('join'); };
+$('acceptBtn').onclick = () => acceptOffer($('offerIn').value);
+$('scanOffer').onclick = () => scan(acceptOffer);
+
+// Opened via scanned invite link
+if (location.hash.length > 1) {
+  const code = location.hash.slice(1);
+  history.replaceState(null, '', location.pathname);
+  acceptOffer(code);
+}
+
+/* ---------- file transfer ---------- */
+function setupChannel(ch) {
+  dc = ch;
+  dc.binaryType = 'arraybuffer';
+  dc.bufferedAmountLowThreshold = 1 << 20;
+  const opened = () => {
+    setStatus('Connected ✅');
+    ['home', 'host', 'join'].forEach(id => show(id, false));
+    show('xfer');
+  };
+  dc.onopen = opened;
+  if (dc.readyState === 'open') opened();
+  dc.onclose = () => setStatus('Disconnected');
+  dc.onmessage = onMessage;
+}
+
+const fmt = n => n < 1024 ? n + ' B' : n < 1 << 20 ? (n / 1024).toFixed(1) + ' KB'
+  : n < 1 << 30 ? (n / (1 << 20)).toFixed(1) + ' MB' : (n / (1 << 30)).toFixed(2) + ' GB';
+
+function addItem(label, size) {
+  const el = document.createElement('div');
+  el.className = 'item';
+  const title = document.createElement('div');
+  title.textContent = `${label} (${fmt(size)})`;
+  const bar = document.createElement('progress');
+  bar.max = size || 1;
+  el.append(title, bar);
+  $('list').prepend(el);
+  return {
+    update: n => { bar.value = n; },
+    done: (url, name) => {
+      bar.remove();
+      if (!url) return title.append(' ✓ sent');
+      const a = document.createElement('a');
+      a.href = url; a.download = name; a.textContent = 'Save';
+      title.append(' — ', a);
+    }
+  };
+}
+
+let sendQueue = Promise.resolve();
+function queueFiles(files) {
+  for (const f of files) sendQueue = sendQueue.then(() => sendFile(f)).catch(e => console.error(e));
+}
+
+async function sendFile(file) {
+  const ui = addItem(`⬆️ ${file.name}`, file.size);
+  dc.send(JSON.stringify({ name: file.name, size: file.size, type: file.type }));
+  for (let off = 0; off < file.size; off += CHUNK) {
+    if (dc.bufferedAmount > HIGH_WATER)
+      await new Promise(r => dc.addEventListener('bufferedamountlow', r, { once: true }));
+    dc.send(await file.slice(off, off + CHUNK).arrayBuffer());
+    ui.update(Math.min(off + CHUNK, file.size));
+  }
+  ui.done();
+}
+
+let incoming = null;
+function onMessage({ data }) {
+  if (typeof data === 'string') {
+    const meta = JSON.parse(data);
+    incoming = { ...meta, chunks: [], got: 0, ui: addItem(`⬇️ ${meta.name}`, meta.size) };
+    if (meta.size === 0) finishIncoming();
+    return;
+  }
+  incoming.chunks.push(data);
+  incoming.got += data.byteLength;
+  incoming.ui.update(incoming.got);
+  if (incoming.got >= incoming.size) finishIncoming();
+}
+function finishIncoming() {
+  const { name, type, chunks, ui } = incoming;
+  ui.done(URL.createObjectURL(new Blob(chunks, { type: type || 'application/octet-stream' })), name);
+  incoming = null;
+}
+
+$('files').onchange = e => { queueFiles([...e.target.files]); e.target.value = ''; };
+const drop = $('drop');
+drop.ondragover = e => { e.preventDefault(); drop.classList.add('over'); };
+drop.ondragleave = () => drop.classList.remove('over');
+drop.ondrop = e => { e.preventDefault(); drop.classList.remove('over'); queueFiles([...e.dataTransfer.files]); };
+</script>
+</body>
+</html>
