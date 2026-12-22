@@ -5,16 +5,16 @@ parent: inkhaven
 ---
 ## Static
 
-in the silence between words
-waiting for you to listen
+in the silence between words<br>
+waiting for you to listen<br>
 the first language, the first music
 
-from the static, whispers
+from the static, whispers<br>
 from the whispers, a god
 
-dreaming on a blank page
-calling it scripture
-hiding the obvious
+dreaming on a blank page<br>
+calling it scripture<br>
+hiding the obvious<br>
 in plain view
 
 [⣀⠄⢠⣤⠐⢀⣠⠖⠂⣀⠠⣠⡀⢀⠄⣠⠂  

@@ -17,7 +17,7 @@ I cook a real meal once a day. Sometimes zero. I drink a premade protein shake i
 
 ### Next time someone tells you they could never go vegan, send them a recipe.
 
-<p>The greatest impact I've had on animal welfare is telling people that <abbr>msg</abbr> makes tofu taste good. The person who's influenced me the most isn't an activist,
-          it's <a href="https://www.youtube.com/@SauceStache/videos">this guy on YouTube who figured out how to make vegan bacon out of rice paper</a>.</p>
+The greatest impact I've had on animal welfare is telling people that <abbr>msg</abbr> makes tofu taste good. The person who's influenced me the most isn't an activist,
+          it's <a href="https://www.youtube.com/@SauceStache/videos">this guy on YouTube who figured out how to make vegan bacon out of rice paper</a>.
 
 Animal welfare organizations should take a cut of their budget and put it into food science. Vegan food needs to compete with "regular" food, not be a niche specialty product. Fix the food and you get the ethics for free.

@@ -8,12 +8,12 @@ categories: [poetry]
 
 ## Wake
 
-Your words linger in the silence.  
-Eyes wet, throat dry,  
-I felt the cold wind blow,  
+Your words linger in the silence.  <br>
+Eyes wet, throat dry,  <br>
+I felt the cold wind blow,  <br>
 and I broke like a wave.
 
-In the wake of my deeds,  
-am I the only one?  
-or did you feel the same cold wind  
+In the wake of my deeds,  <br>
+am I the only one?  <br>
+or did you feel the same cold wind  <br>
 as you sailed away?

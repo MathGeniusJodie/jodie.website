@@ -10,7 +10,7 @@ parent: inkhaven
 
 Humans like progress. So we get satisfaction from our todo list getting shorter. But this creates a bad incentive: adding a task makes the list longer, which feels like regression. So you stop adding things. And forget them.
 
-Cross off finished items, leaving them visible. Now the number you're optimizing is tasks done, not tasks remaining. Adding tasks becomes an opportunity instead of a burden.
+Cross off finished items. Leave them visible. Now the number you're optimizing is tasks *done*, not tasks *remaining*. Adding tasks becomes an opportunity instead of a burden.
 
 ### Friendly Problems
 

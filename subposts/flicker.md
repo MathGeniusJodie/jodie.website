@@ -5,20 +5,20 @@ parent: inkhaven
 ---
 ## Flicker
 
-wearing other people's faces
+wearing other people's faces<br>
 playing parts we barely know
 
-building walls of politeness
-filling gaps with white noise
+building walls of politeness<br>
+filling gaps with noise
 
-shallow prayers never answered
+shallow prayers never answered<br>
 arms outstretched but never touching
 
-pressing our palms to the glass
+pressing our palms to the glass<br>
 searching for a pulse behind the glow
 
-under the neon rain  
+under the neon rain<br>
 we stand, mouths open
 
-we mistake the flicker for warmth  
+we mistake the flicker for warmth<br>
 mistake the warmth for love

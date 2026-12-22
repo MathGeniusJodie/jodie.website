@@ -25,7 +25,7 @@ Not following the plan puts you in deliberation mode. Is this a legitimate reaso
 
 Undisciplined people work _harder_. They're _more_ exhausted.
 
-They spend their thinking budget on negotiating with themselves and have little left for actual work. The prevailing idea that discipline is "grinding" and "sacrifice" is harmful and just _wrong_. People who are exhausted assume they can't do it and don't try.
+They spend their thinking budget on negotiating with themselves and have little left for actual work. The prevailing idea that discipline is "grinding" and "sacrifice" is harmful and just _wrong_. People who are exhausted assume they can't do it and don't even try.
 
 Moral judgements about lack of discipline make the exhaustion even worse through guilt. _Replacing Guilt_ by Nate Soares was one of the most influential books on my life. Without guilt, I can work hard indefinitely. Guilt is so tiring that it was my bottleneck.
 
@@ -43,7 +43,7 @@ Grayshirt the grayshirtable. Make checklists, calendars and flowcharts for every
 
 The common productivity advice of breaking big tasks into smaller chunks isn't just about small tasks feeling less daunting. Decomposition and planning _is_ the hard part, once it's done the execution is often trivial.
 
-The planning can also be systematic. What kind of task is this? What's the standard shape of the solution? What are the typical sub-steps? Hell, just get an AI to do it.
+The planning can also be more systematic. What kind of task is this? What's the standard shape of the solution? What are the typical sub-steps? Hell, just get an AI to do it for you.
 
 Use your thinking capacity for high level planning. For figuring out what's wrong and for the efficient way to fix it.
 

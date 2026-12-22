@@ -12,4 +12,4 @@ Do the process every day, prioritise it, make it a part of your schedule. Get go
 
 ### But…
 
-Ask yourself if the process is still serving you. Maybe you're already past the goal.
+Once in a while, ask yourself if the process is still serving you. Maybe you're already past the goal.

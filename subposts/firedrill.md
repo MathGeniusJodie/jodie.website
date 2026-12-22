@@ -11,4 +11,4 @@ So schedule a deliberate day of self destruction. Go back to all your bad habits
 
 Bad habits aren't addictions. The habit's badness is the whole experience. There's no hit to hook you back in. Stay up till 4am! Skip the gym! Have terrible posture! The crucial part is that you need to do this when you are mentally healthy and feeling great.
 
-The reasons won't be theoretical anymore. You'll know, from your lizard brain to your superego, that you *actually do not want to*.
+Then the reason for stopping won't be theoretical anymore. You'll know, from your lizard brain to your superego, that you *actually do not want to*.

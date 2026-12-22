@@ -8,11 +8,11 @@ categories: [poetry]
 
 ## King of the Hill
 
-shimmering dewdrops  
+shimmering dewdrops<br>
 jewels in the grass
 
-dawn's vaulted ceiling  
+dawn's vaulted ceiling  <br>
 adorned with golden clouds
 
-this hill, my ornate throne  
+this hill, my ornate throne  <br>
 where I am king

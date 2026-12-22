@@ -7,9 +7,9 @@ parent: inkhaven
 
 I used to think that all I needed to maximize my sleep was widely known and on the first page of google, but now I've gotten to the point where obscure and original methods probably contributed to my sleep quality more than the obvious ones.
 
-### The Obvious
+### Fist, the Obvious
 
-Sleeping at the same time every night, even weekends, is non-negotiable. Winding down before bed is also important. Not eating before bed also helps (I have my last meal 4 hours before). Exercise makes me sleep a bit better but it isn't load-bearing. Other sleep tips haven't helped me enough to rule out placebo: avoiding blue light, melatonin, white noise.
+Sleeping and waking up at the same time, even on weekends, is non-negotiable. Winding down before bed is also important. Not eating before bed also helps (I have my last meal 4 hours before). Exercise makes me sleep better. Other sleep tips haven't helped me enough to rule out placebo: avoiding blue light, melatonin, white noise.
 
 ### Blackout Curtains ++
 
@@ -39,7 +39,7 @@ I was only 20 pounds overweight. I didn't even think I was overweight.
 
 ### Piss Management
 
-I learned that drinking too _little_ can also make you pee more. Urine that is too concentrated irritates your bladder. Try drinking more water if you think you have a naturally small bladder, you might not have a small bladder at all. I didn't. You might also just wake up in the middle of the night simply from habit. Just going back to sleep without peeing for a few days might reset you.
+I learned that drinking too _little_ can also make you pee more. Urine that's too concentrated irritates your bladder. Try drinking more water if you think you have a naturally small bladder. You might not have a small bladder at all. I didn't. You might also just wake up in the middle of the night simply from habit. Just going back to sleep without peeing for a few days might reset you.
 
 <div role="separator" class="⁂"></div>
 

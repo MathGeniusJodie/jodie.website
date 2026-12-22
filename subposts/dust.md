@@ -5,14 +5,14 @@ parent: inkhaven
 ---
 ## Dust
 
-the ground under your feet  
+the ground under your feet<br>
 built from what ceased to be
 
-each grain of sand  
+each grain of sand  <br>
 a graveyard of forgotten stars
 
-your body only borrows  
+your body only borrows  <br>
 what the earth will reclaim
 
-the dust will call you home  
+the dust will call you home  <br>
 the ground under a stranger's feet

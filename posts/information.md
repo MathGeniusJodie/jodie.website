@@ -4,7 +4,7 @@ categories: [math]
 ---
 ## Graphics Optimization is Information Theory
 
-I've been working on an image compression format lately (coming soon!). This led me down the rabbit hole of [information theory](https://en.wikipedia.org/wiki/Information_theory), and it's made me see graphics programming with a fresh perspective.
+I've been working on an image compression format lately. This led me down the rabbit hole of [information theory](https://en.wikipedia.org/wiki/Information_theory), and it's made me see graphics programming with a fresh perspective.
 
 Information theory is too often overlooked in the context of graphics optimization. It’s not just adjacent to what we do. It's the whole darn [map](https://en.wikipedia.org/wiki/Map%E2%80%93territory_relation)!
 
@@ -14,7 +14,7 @@ Redundancy can be compressed. This principle applies to compute, not just storag
 
 ### Less Data Also Matters
 
-<p>Low-end hardware is usually bottlenecked by memory bandwidth, not compute. Phones and <abbr>igpu</abbr> powered laptops also tend to have less vram!</p>
+Low-end hardware is usually bottlenecked by memory bandwidth, not compute. Phones and <abbr>igpu</abbr> powered laptops also tend to have less vram!
 
 Making data smaller also makes space for something else, like lookup tables or acceleration structures that would be unviable otherwise
 

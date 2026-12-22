@@ -7,13 +7,13 @@ categories: [life]
 
 ## The Case for Single-Purpose Devices
 
-The smartphone isn't the ultimate tool. It isn't even _a_ tool. It's _all_ the tools.
+The smartphone isn't the ultimate tool. It's not even _a_ tool. It's _all_ the tools.
 
 ### You Aren't the Main Character
 
 If you have a book, you read. If you have a camera, you take pictures. If you have a Game Boy, you play a game. If you have all of those crammed into a phone, you don’t do any of that. You scroll TikTok.
 
-When you pick up a book, you’ve already decided to read. When you pick up your phone, you’ve decided nothing. The phone decides for you.
+When you pick up a book, you’ve decided to read. When you pick up your phone, you’ve decided nothing. The phone decides for you.
 
 ### Swiss Army Knives
 
@@ -27,11 +27,9 @@ Single-purpose devices are making a quiet comeback because they never lost. Ever
 
 ### [Chesterton](https://en.wikipedia.org/wiki/G._K._Chesterton#Chesterton's_fence)'s Turntable
 
-<p>
     Vinyls and Polaroids aren't just back because of nostalgia.
     "Better" technology was missing something important. Vinyl records encourage active listening. Instant cameras don't post to Instagram and ruin your <abbr>opsec</abbr>.
     Often newer technology is a different trade-off, not an outright improvement.
-  </p>
 
 After 15 years of going full phone. I'm gradually reintroducing the things I thought it killed. I'm buying and borrowing books again. Books are so nice to read compared to a screen, I love them! I've been carrying a paper notepad and a pen again. I love how it allows me to take notes while talking to someone, during classes, or at church without looking rude by pulling out my phone. Paper is freeing. I can draw and highlight and annotate with no friction. It's the better tool for the job.
 
