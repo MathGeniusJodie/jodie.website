@@ -4,9 +4,9 @@
         <description><![CDATA[Personal blog by Jodie covering math, poetry, web development, and life]]></description>
         <link>https://jodie.website</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 29 Nov 2026 15:38:16 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 18:22:43 GMT</lastBuildDate>
         <atom:link href="https://jodie.website/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 29 Nov 2026 15:38:15 GMT</pubDate>
+        <pubDate>Tue, 22 Dec 2026 18:22:43 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <ttl>60</ttl>
         <item>
@@ -18,7 +18,7 @@
 <p>Shortly after the release of Opus 5 (the one with the obviously insane writing style), I started to notice AI writing being passed off as someone's original work EVERYWHERE. I freaked the fuck out. I was seeing myself from the outside and I hated it. I realized that I had been blind to how my posts sounded like AI slop and not like me. I rage-cancelled my account and have been on a kind of detox from using LLMs since.</p>
 <p>Since then I also haven't been posting much on here. I was drafting this post but couldn't pull the trigger. I felt I couldn't continue until it was out.</p>
 <h3>RUN</h3>
-<p>I urge you, dear reader, to not let this kind of thing happen to you. You are the only person who can make <em>your</em> art. You're the only person who can think your thoughts. Trust yourself to have the ability to make things, even if they aren't "good".</p>
+<p>I urge you, dear reader, to not let this kind of thing happen to you. You are the only person who can make <em>your</em> art. You're the only person who can think <em>your</em> thoughts. Trust yourself to have the ability to make things, even if they aren't "good".</p>
 <p>Talking to AI too much is dangerous. I go outside. I spend lots of time with my friends. I have the confidence to make art. I have good mental health. The fact this still happened to me makes me very concerned for more vulnerable people. I used to think that AI psychosis was quaint. Now it terrifies the shit out of me.</p>]]></description>
             <link>https://jodie.website#confession</link>
             <guid isPermaLink="false">https://jodie.website#confession</guid>
@@ -32,7 +32,7 @@
 <p>Shortly after the release of Opus 5 (the one with the obviously insane writing style), I started to notice AI writing being passed off as someone's original work EVERYWHERE. I freaked the fuck out. I was seeing myself from the outside and I hated it. I realized that I had been blind to how my posts sounded like AI slop and not like me. I rage-cancelled my account and have been on a kind of detox from using LLMs since.</p>
 <p>Since then I also haven't been posting much on here. I was drafting this post but couldn't pull the trigger. I felt I couldn't continue until it was out.</p>
 <h3>RUN</h3>
-<p>I urge you, dear reader, to not let this kind of thing happen to you. You are the only person who can make <em>your</em> art. You're the only person who can think your thoughts. Trust yourself to have the ability to make things, even if they aren't "good".</p>
+<p>I urge you, dear reader, to not let this kind of thing happen to you. You are the only person who can make <em>your</em> art. You're the only person who can think <em>your</em> thoughts. Trust yourself to have the ability to make things, even if they aren't "good".</p>
 <p>Talking to AI too much is dangerous. I go outside. I spend lots of time with my friends. I have the confidence to make art. I have good mental health. The fact this still happened to me makes me very concerned for more vulnerable people. I used to think that AI psychosis was quaint. Now it terrifies the shit out of me.</p>]]></content:encoded>
         </item>
         <item>
@@ -91,17 +91,22 @@
 <p>I cook a real meal once a day. Sometimes zero. I drink a premade protein shake instead. These shakes are load-bearing to my quality of life. I tried soylent, the only decent vegan meal replacement shake. My gut hates it. It also happens to be more expensive.</p>
 <h3>Next time someone tells you they could never go vegan, send them a recipe.</h3>
 <p>The greatest impact I've had on animal welfare is telling people that <abbr>msg</abbr> makes tofu taste good. The person who's influenced me the most isn't an activist,
-          it's <a href="https://www.youtube.com/@SauceStache/videos" target="_blank">this guy on YouTube who figured out how to make vegan bacon out of rice paper</a>.</p><p>Animal welfare organizations should take a cut of their budget and put it into food science. Vegan food needs to compete with "regular" food, not be a niche specialty product. Fix the food and you get the ethics for free.</p>
+          it's <a href="https://www.youtube.com/@SauceStache/videos" target="_blank">this guy on YouTube who figured out how to make vegan bacon out of rice paper</a>.</p>
+<p>Animal welfare organizations should take a cut of their budget and put it into food science. Vegan food needs to compete with "regular" food, not be a niche specialty product. Fix the food and you get the ethics for free.</p>
       </article>
     </details></li>
     <li><details>
       <summary>April 3<sup>rd</sup> - <strong>Dust</strong></summary>
       <article>
         <h2>Dust</h2>
-<p>the ground under your feet<br>built from what ceased to be</p>
-<p>each grain of sand<br>a graveyard of forgotten stars</p>
-<p>your body only borrows<br>what the earth will reclaim</p>
-<p>the dust will call you home<br>the ground under a stranger's feet</p>
+<p>the ground under your feet<br>
+built from what ceased to be</p>
+<p>each grain of sand  <br>
+a graveyard of forgotten stars</p>
+<p>your body only borrows  <br>
+what the earth will reclaim</p>
+<p>the dust will call you home  <br>
+the ground under a stranger's feet</p>
       </article>
     </details></li>
     <li><details>
@@ -141,10 +146,10 @@ log(1/√<em>a</em>)      = −log(<em>a</em>) / 2</code></pre>
       <summary>April 5<sup>th</sup> - <strong>Use Your Phone Less by Making It <em>More</em> Fun</strong></summary>
       <article>
         <h2>Use Your Phone Less by Making It <em>More</em> Fun</h2>
-<p>Digital minimalism advice is usually about making your phone worse. Add friction. Greyscale the screen. Buy a flip phone.</p>
-<p>You don't have to make your phone miserable to use. The terminal goal isn't "use your phone less." The goal is doing the things you actually want to do. You can read books on your phone, text your friends, write, navigate somewhere new. None of that is the problem. When your phone only has those there's no void to fill by scrolling.</p>
+<p>Digital minimalism advice is usually about making your phone worse.</p>
+<p>You don't have to make your phone miserable to use. The terminal goal isn't "use your phone less." The goal is doing the things you actually want to do. You can read books on your phone, text your friends, write, navigate somewhere new. None of that is the problem. When your phone only has those, there's no void to fill by scrolling because there's no void. Your phone has good things on it.</p>
 <h3>Remove Your Browser</h3>
-<p>Most things you'd use a mobile browser for have an app. Single purpose, no distractions. To look something up, AI chatbots and Wikipedia search are usually better tools.</p>
+<p>Most things you'd use a mobile browser for have an app. They have a single purpose and no distractions. To look something up, AI chatbots and Wikipedia search are usually better tools than Google.</p>
 <p>For the rare case you <em>need</em> a browser, there's <a href="https://www.mozilla.org/en-CA/firefox/browsers/mobile/focus/" target="_blank">Firefox Focus</a>. When you close it, it wipes everything. No start page, no autocomplete, no history. You can only go on websites intentionally. It doesn't keep you logged in either. Every addictive platform requires a login. No login, no slop.</p>
 <h3>And it Works?</h3>
 <p>Now when I pick up my phone reflexively to fill time, there's nothing to scroll. I put it down. Or I text a friend, read a book, write a blog post. No willpower. No discomfort. I never regret being on my phone.</p>
@@ -278,8 +283,8 @@ p {
       <article>
         <h2>Sleepmaxxing</h2>
 <p>I used to think that all I needed to maximize my sleep was widely known and on the first page of google, but now I've gotten to the point where obscure and original methods probably contributed to my sleep quality more than the obvious ones.</p>
-<h3>The Obvious</h3>
-<p>Sleeping at the same time every night, even weekends, is non-negotiable. Winding down before bed is also important. Not eating before bed also helps (I have my last meal 4 hours before). Exercise makes me sleep a bit better but it isn't load-bearing. Other sleep tips haven't helped me enough to rule out placebo: avoiding blue light, melatonin, white noise.</p>
+<h3>Fist, the Obvious</h3>
+<p>Sleeping and waking up at the same time, even on weekends, is non-negotiable. Winding down before bed is also important. Not eating before bed also helps (I have my last meal 4 hours before). Exercise makes me sleep better. Other sleep tips haven't helped me enough to rule out placebo: avoiding blue light, melatonin, white noise.</p>
 <h3>Blackout Curtains ++</h3>
 <p>Regular blackout curtains leave a gap and light bounces between the wall and the curtain, leaking light into the room. Dark colored curtains aren't enough, as the light bounce is <a href="https://en.wikipedia.org/wiki/Specular_reflection" target="_blank">specular</a>. You want velvet, or <a href="https://www.musoublack.com/collections/fabrics" target="_blank">Musou&nbsp;Black fabric</a>, if you're fancy. You also want to make a flexible gasket at the bottom of the window frame, again with black felt, unless your curtains go all the way to the floor, that's the key.</p>
 <h3>Mobility</h3>
@@ -295,7 +300,7 @@ p {
           I thought I had just lost the genetic lottery and just had acid reflux
           and sleep apnea for no reason. Well, turns out losing 20 pounds fixed both.</p>
 <h3>Piss Management</h3>
-<p>I learned that drinking too <em>little</em> can also make you pee more. Urine that is too concentrated irritates your bladder. Try drinking more water if you think you have a naturally small bladder, you might not have a small bladder at all. I didn't. You might also just wake up in the middle of the night simply from habit. Just going back to sleep without peeing for a few days might reset you.</p>
+<p>I learned that drinking too <em>little</em> can also make you pee more. Urine that's too concentrated irritates your bladder. Try drinking more water if you think you have a naturally small bladder. You might not have a small bladder at all. I didn't. You might also just wake up in the middle of the night simply from habit. Just going back to sleep without peeing for a few days might reset you.</p>
 <div role="separator" class="⁂"></div>
 <p>I fixed my sleep by sleeping less, on the floor, after drinking more water in order to pee less. If someone told me all this two years ago I would've blocked them. Do not trust me. I am not a doctor.</p>
       </article>
@@ -446,7 +451,7 @@ strained. Ordered dithering isn't just the past, it's the future as well!</p>
 </blockquote>
 <h2>You aren't supposed to <em>finish</em> a todo list</h2>
 <p>Humans like progress. So we get satisfaction from our todo list getting shorter. But this creates a bad incentive: adding a task makes the list longer, which feels like regression. So you stop adding things. And forget them.</p>
-<p>Cross off finished items, leaving them visible. Now the number you're optimizing is tasks done, not tasks remaining. Adding tasks becomes an opportunity instead of a burden.</p>
+<p>Cross off finished items. Leave them visible. Now the number you're optimizing is tasks <em>done</em>, not tasks <em>remaining</em>. Adding tasks becomes an opportunity instead of a burden.</p>
 <h3>Friendly Problems</h3>
 <p>Don't hesitate to add trivial tasks. Like taking a walk or making tea. Everything deserves to be on there. You're collecting achievements, the more the better. Finishing easy tasks builds momentum. It turns chores into a fun game.</p>
       </article>
@@ -460,25 +465,27 @@ strained. Ordered dithering isn't just the past, it's the future as well!</p>
 </blockquote>
 <h2>Excuses are Todos</h2>
 <p>An excuse is a todo item with a bad attitude.</p>
-<p>"I'd start a blog but I don't know how to set up a website." Not knowing how to set up a website isn't an immutable fact about the universe. That's a thing you can fix by learning how to set up a website. That's a todo. "I'd eat better but I don't know how to cook." Same thing. The excuse contains the solution. Todo.</p>
-<p>Now the meta-reason why you don't learn HTML and cooking is probably that you don't have the time or energy right now. That's the beauty of a todo: when you catch yourself saying "I can't because X", you write down "fix X". You have no obligation to fix X. It's just there in case you're bored or motivated one day in the future.</p>
-<p>Can't fix X because of Y? That's just another todo. Can't fix Y because of Z? Write that down too. You've turned moaning into a step-by-step plan.</p>
+<p>"I'd start a blog but I don't know how to set up a website." Not knowing how to set up a website isn't an immutable fact about the universe. That's a thing you can fix by learning how to set up a website. That's a todo. "I'd eat better but I don't know how to cook." Same thing. The excuse contains the solution. It's a todo.</p>
+<p>Now the meta-reason why you don't learn HTML and cooking is probably that you don't have the time or energy right now. That's the beauty of a todo: when you catch yourself saying "I can'tdo that because X", you write down "fix X". You have no obligation to fix X. It's just there in case you're bored or motivated one day in the future.</p>
+<p>You can't fix X because of Y? That's just another todo. Can't fix Y because of Z? Write that down too. You've turned moaning into a step-by-step plan to fix your problem.</p>
       </article>
     </details></li>
     <li><details>
       <summary>April 14<sup>th</sup> - <strong>Flicker</strong></summary>
       <article>
         <h2>Flicker</h2>
-<p>wearing other people's faces
+<p>wearing other people's faces<br>
 playing parts we barely know</p>
-<p>building walls of politeness
-filling gaps with white noise</p>
-<p>shallow prayers never answered
+<p>building walls of politeness<br>
+filling gaps with noise</p>
+<p>shallow prayers never answered<br>
 arms outstretched but never touching</p>
-<p>pressing our palms to the glass
+<p>pressing our palms to the glass<br>
 searching for a pulse behind the glow</p>
-<p>under the neon rain<br>we stand, mouths open</p>
-<p>we mistake the flicker for warmth<br>mistake the warmth for love</p>
+<p>under the neon rain<br>
+we stand, mouths open</p>
+<p>we mistake the flicker for warmth<br>
+mistake the warmth for love</p>
       </article>
     </details></li>
     <li>April 15<sup>th</sup> - <strong><a href="https://jodie.website/#awesome" target="_blank">Everything is Awesome</a></strong></li>
@@ -632,7 +639,7 @@ Newton: y*(1 + x*Log[2] - Log[y])</code></pre>
 <p>Not following the plan puts you in deliberation mode. Is this a legitimate reason to deviate? What will I do instead? Is "instead" better or am I just lying to myself? Will I regret this? And then you have to live with the decision, which means thinking about if it was right, which is more deliberation. You've converted a cheap execution task into an expensive meta-task about whether to execute.</p>
 <h3>Grindset Considered Harmful</h3>
 <p>Undisciplined people work <em>harder</em>. They're <em>more</em> exhausted.</p>
-<p>They spend their thinking budget on negotiating with themselves and have little left for actual work. The prevailing idea that discipline is "grinding" and "sacrifice" is harmful and just <em>wrong</em>. People who are exhausted assume they can't do it and don't try.</p>
+<p>They spend their thinking budget on negotiating with themselves and have little left for actual work. The prevailing idea that discipline is "grinding" and "sacrifice" is harmful and just <em>wrong</em>. People who are exhausted assume they can't do it and don't even try.</p>
 <p>Moral judgements about lack of discipline make the exhaustion even worse through guilt. <em>Replacing Guilt</em> by Nate Soares was one of the most influential books on my life. Without guilt, I can work hard indefinitely. Guilt is so tiring that it was my bottleneck.</p>
 <p>Disciplined people don't have some mysterious extra capacity. They just skip the cost of meta-decisions and guilt-processing. A disciplined person runs in heuristic-mode all day and has their thinking budget available for real problems.</p>
 <h3>Grayshirting</h3>
@@ -641,7 +648,7 @@ Newton: y*(1 + x*Log[2] - Log[y])</code></pre>
 <p>Grayshirt the grayshirtable. Make checklists, calendars and flowcharts for everything. Make routine routine and make the correct thing the easy thing.</p>
 <h3>Even Planning can be Doing</h3>
 <p>The common productivity advice of breaking big tasks into smaller chunks isn't just about small tasks feeling less daunting. Decomposition and planning <em>is</em> the hard part, once it's done the execution is often trivial.</p>
-<p>The planning can also be systematic. What kind of task is this? What's the standard shape of the solution? What are the typical sub-steps? Hell, just get an AI to do it.</p>
+<p>The planning can also be more systematic. What kind of task is this? What's the standard shape of the solution? What are the typical sub-steps? Hell, just get an AI to do it for you.</p>
 <p>Use your thinking capacity for high level planning. For figuring out what's wrong and for the efficient way to fix it.</p>
 <div role="separator" class="⁂"></div>
 <p>The other day I bought a tally counter. I click it when I do what I'm supposed to immediately, instead of deliberating. Despite having the concept of "thinking is hard" in the front of my mind for years, I'm at 24 and it's not even noon. Microdecisions are everywhere.</p>
@@ -658,14 +665,14 @@ Newton: y*(1 + x*Log[2] - Log[y])</code></pre>
       <summary>April 23<sup>rd</sup> - <strong>Static</strong></summary>
       <article>
         <h2>Static</h2>
-<p>in the silence between words
-waiting for you to listen
+<p>in the silence between words<br>
+waiting for you to listen<br>
 the first language, the first music</p>
-<p>from the static, whispers
+<p>from the static, whispers<br>
 from the whispers, a god</p>
-<p>dreaming on a blank page
-calling it scripture
-hiding the obvious
+<p>dreaming on a blank page<br>
+calling it scripture<br>
+hiding the obvious<br>
 in plain view</p>
 <p><a href="https://inv.thepixora.com/embed/J4A3U75qzg8?t=6" target="_blank">⣀⠄⢠⣤⠐⢀⣠⠖⠂⣀⠠⣠⡀⢀⠄⣠⠂<br>⡠⣀⠐⠄⣀⠠⣤⠂⢀⠠⣠⠐⠁⡀⣀⠄⢀⣠<br>⢀⠂⣠⠠⣀⠐⢠⣀⠄⣠⠂⡀⣠⠐⠄⢀⡠⠂</a></p>
       </article>
@@ -678,7 +685,7 @@ in plain view</p>
 <p>It's easy to not notice the impact a habit has, because it becomes your new normal. People go back to bad habits in moments of vulnerability. If you feel like shit, and you do the habit that makes you feel like shit, you won't feel the difference. You'll go back to the old habits without noticing it's hurting you.</p>
 <p>So schedule a deliberate day of self destruction. Go back to all your bad habits.</p>
 <p>Bad habits aren't addictions. The habit's badness is the whole experience. There's no hit to hook you back in. Stay up till 4am! Skip the gym! Have terrible posture! The crucial part is that you need to do this when you are mentally healthy and feeling great.</p>
-<p>The reasons won't be theoretical anymore. You'll know, from your lizard brain to your superego, that you <em>actually do not want to</em>.</p>
+<p>Then the reason for stopping won't be theoretical anymore. You'll know, from your lizard brain to your superego, that you <em>actually do not want to</em>.</p>
       </article>
     </details></li>
     <li><details>
@@ -695,7 +702,7 @@ in plain view</p>
       <article>
         <h2>Improve by Giving Up</h2>
 <p>Diminishing returns are often only diminishing returns in your current paradigm. There's a breakthrough waiting, but you <em>won't</em> find it by doing the same thing more. Go do something else.</p>
-<p>A trick from painting could help you with computer graphics. Beatboxing can teach you something about image compression. The insight doesn't even have to come from the thing itself, just the change of frame. People famously get breakthroughs from walking, meditating, sleeping.</p>
+<p>A trick from painting could help you with computer graphics. Beatboxing can teach you something about image compression. The insight doesn't even have to come from the thing itself, just the change of frame. People famously get breakthroughs from walking, meditating, sleeping, taking a shower. </p>
 <p>The most influential math people had incredible breadth: John von Neumann, Gauss, Euler. The most prolific living mathematician is Terence Tao and he does <em>everything</em>. Name an influential math discovery that <em>didn't</em> come from cross-pollination.</p>
 <p>When you hit a wall, stop pushing. Go around it.</p>
       </article>
@@ -801,17 +808,22 @@ in plain view</p>
 <p>I cook a real meal once a day. Sometimes zero. I drink a premade protein shake instead. These shakes are load-bearing to my quality of life. I tried soylent, the only decent vegan meal replacement shake. My gut hates it. It also happens to be more expensive.</p>
 <h3>Next time someone tells you they could never go vegan, send them a recipe.</h3>
 <p>The greatest impact I've had on animal welfare is telling people that <abbr>msg</abbr> makes tofu taste good. The person who's influenced me the most isn't an activist,
-          it's <a href="https://www.youtube.com/@SauceStache/videos" target="_blank">this guy on YouTube who figured out how to make vegan bacon out of rice paper</a>.</p><p>Animal welfare organizations should take a cut of their budget and put it into food science. Vegan food needs to compete with "regular" food, not be a niche specialty product. Fix the food and you get the ethics for free.</p>
+          it's <a href="https://www.youtube.com/@SauceStache/videos" target="_blank">this guy on YouTube who figured out how to make vegan bacon out of rice paper</a>.</p>
+<p>Animal welfare organizations should take a cut of their budget and put it into food science. Vegan food needs to compete with "regular" food, not be a niche specialty product. Fix the food and you get the ethics for free.</p>
       </article>
     </details></li>
     <li><details>
       <summary>April 3<sup>rd</sup> - <strong>Dust</strong></summary>
       <article>
         <h2>Dust</h2>
-<p>the ground under your feet<br>built from what ceased to be</p>
-<p>each grain of sand<br>a graveyard of forgotten stars</p>
-<p>your body only borrows<br>what the earth will reclaim</p>
-<p>the dust will call you home<br>the ground under a stranger's feet</p>
+<p>the ground under your feet<br>
+built from what ceased to be</p>
+<p>each grain of sand  <br>
+a graveyard of forgotten stars</p>
+<p>your body only borrows  <br>
+what the earth will reclaim</p>
+<p>the dust will call you home  <br>
+the ground under a stranger's feet</p>
       </article>
     </details></li>
     <li><details>
@@ -851,10 +863,10 @@ log(1/√<em>a</em>)      = −log(<em>a</em>) / 2</code></pre>
       <summary>April 5<sup>th</sup> - <strong>Use Your Phone Less by Making It <em>More</em> Fun</strong></summary>
       <article>
         <h2>Use Your Phone Less by Making It <em>More</em> Fun</h2>
-<p>Digital minimalism advice is usually about making your phone worse. Add friction. Greyscale the screen. Buy a flip phone.</p>
-<p>You don't have to make your phone miserable to use. The terminal goal isn't "use your phone less." The goal is doing the things you actually want to do. You can read books on your phone, text your friends, write, navigate somewhere new. None of that is the problem. When your phone only has those there's no void to fill by scrolling.</p>
+<p>Digital minimalism advice is usually about making your phone worse.</p>
+<p>You don't have to make your phone miserable to use. The terminal goal isn't "use your phone less." The goal is doing the things you actually want to do. You can read books on your phone, text your friends, write, navigate somewhere new. None of that is the problem. When your phone only has those, there's no void to fill by scrolling because there's no void. Your phone has good things on it.</p>
 <h3>Remove Your Browser</h3>
-<p>Most things you'd use a mobile browser for have an app. Single purpose, no distractions. To look something up, AI chatbots and Wikipedia search are usually better tools.</p>
+<p>Most things you'd use a mobile browser for have an app. They have a single purpose and no distractions. To look something up, AI chatbots and Wikipedia search are usually better tools than Google.</p>
 <p>For the rare case you <em>need</em> a browser, there's <a href="https://www.mozilla.org/en-CA/firefox/browsers/mobile/focus/" target="_blank">Firefox Focus</a>. When you close it, it wipes everything. No start page, no autocomplete, no history. You can only go on websites intentionally. It doesn't keep you logged in either. Every addictive platform requires a login. No login, no slop.</p>
 <h3>And it Works?</h3>
 <p>Now when I pick up my phone reflexively to fill time, there's nothing to scroll. I put it down. Or I text a friend, read a book, write a blog post. No willpower. No discomfort. I never regret being on my phone.</p>
@@ -988,8 +1000,8 @@ p {
       <article>
         <h2>Sleepmaxxing</h2>
 <p>I used to think that all I needed to maximize my sleep was widely known and on the first page of google, but now I've gotten to the point where obscure and original methods probably contributed to my sleep quality more than the obvious ones.</p>
-<h3>The Obvious</h3>
-<p>Sleeping at the same time every night, even weekends, is non-negotiable. Winding down before bed is also important. Not eating before bed also helps (I have my last meal 4 hours before). Exercise makes me sleep a bit better but it isn't load-bearing. Other sleep tips haven't helped me enough to rule out placebo: avoiding blue light, melatonin, white noise.</p>
+<h3>Fist, the Obvious</h3>
+<p>Sleeping and waking up at the same time, even on weekends, is non-negotiable. Winding down before bed is also important. Not eating before bed also helps (I have my last meal 4 hours before). Exercise makes me sleep better. Other sleep tips haven't helped me enough to rule out placebo: avoiding blue light, melatonin, white noise.</p>
 <h3>Blackout Curtains ++</h3>
 <p>Regular blackout curtains leave a gap and light bounces between the wall and the curtain, leaking light into the room. Dark colored curtains aren't enough, as the light bounce is <a href="https://en.wikipedia.org/wiki/Specular_reflection" target="_blank">specular</a>. You want velvet, or <a href="https://www.musoublack.com/collections/fabrics" target="_blank">Musou&nbsp;Black fabric</a>, if you're fancy. You also want to make a flexible gasket at the bottom of the window frame, again with black felt, unless your curtains go all the way to the floor, that's the key.</p>
 <h3>Mobility</h3>
@@ -1005,7 +1017,7 @@ p {
           I thought I had just lost the genetic lottery and just had acid reflux
           and sleep apnea for no reason. Well, turns out losing 20 pounds fixed both.</p>
 <h3>Piss Management</h3>
-<p>I learned that drinking too <em>little</em> can also make you pee more. Urine that is too concentrated irritates your bladder. Try drinking more water if you think you have a naturally small bladder, you might not have a small bladder at all. I didn't. You might also just wake up in the middle of the night simply from habit. Just going back to sleep without peeing for a few days might reset you.</p>
+<p>I learned that drinking too <em>little</em> can also make you pee more. Urine that's too concentrated irritates your bladder. Try drinking more water if you think you have a naturally small bladder. You might not have a small bladder at all. I didn't. You might also just wake up in the middle of the night simply from habit. Just going back to sleep without peeing for a few days might reset you.</p>
 <div role="separator" class="⁂"></div>
 <p>I fixed my sleep by sleeping less, on the floor, after drinking more water in order to pee less. If someone told me all this two years ago I would've blocked them. Do not trust me. I am not a doctor.</p>
       </article>
@@ -1156,7 +1168,7 @@ strained. Ordered dithering isn't just the past, it's the future as well!</p>
 </blockquote>
 <h2>You aren't supposed to <em>finish</em> a todo list</h2>
 <p>Humans like progress. So we get satisfaction from our todo list getting shorter. But this creates a bad incentive: adding a task makes the list longer, which feels like regression. So you stop adding things. And forget them.</p>
-<p>Cross off finished items, leaving them visible. Now the number you're optimizing is tasks done, not tasks remaining. Adding tasks becomes an opportunity instead of a burden.</p>
+<p>Cross off finished items. Leave them visible. Now the number you're optimizing is tasks <em>done</em>, not tasks <em>remaining</em>. Adding tasks becomes an opportunity instead of a burden.</p>
 <h3>Friendly Problems</h3>
 <p>Don't hesitate to add trivial tasks. Like taking a walk or making tea. Everything deserves to be on there. You're collecting achievements, the more the better. Finishing easy tasks builds momentum. It turns chores into a fun game.</p>
       </article>
@@ -1170,25 +1182,27 @@ strained. Ordered dithering isn't just the past, it's the future as well!</p>
 </blockquote>
 <h2>Excuses are Todos</h2>
 <p>An excuse is a todo item with a bad attitude.</p>
-<p>"I'd start a blog but I don't know how to set up a website." Not knowing how to set up a website isn't an immutable fact about the universe. That's a thing you can fix by learning how to set up a website. That's a todo. "I'd eat better but I don't know how to cook." Same thing. The excuse contains the solution. Todo.</p>
-<p>Now the meta-reason why you don't learn HTML and cooking is probably that you don't have the time or energy right now. That's the beauty of a todo: when you catch yourself saying "I can't because X", you write down "fix X". You have no obligation to fix X. It's just there in case you're bored or motivated one day in the future.</p>
-<p>Can't fix X because of Y? That's just another todo. Can't fix Y because of Z? Write that down too. You've turned moaning into a step-by-step plan.</p>
+<p>"I'd start a blog but I don't know how to set up a website." Not knowing how to set up a website isn't an immutable fact about the universe. That's a thing you can fix by learning how to set up a website. That's a todo. "I'd eat better but I don't know how to cook." Same thing. The excuse contains the solution. It's a todo.</p>
+<p>Now the meta-reason why you don't learn HTML and cooking is probably that you don't have the time or energy right now. That's the beauty of a todo: when you catch yourself saying "I can'tdo that because X", you write down "fix X". You have no obligation to fix X. It's just there in case you're bored or motivated one day in the future.</p>
+<p>You can't fix X because of Y? That's just another todo. Can't fix Y because of Z? Write that down too. You've turned moaning into a step-by-step plan to fix your problem.</p>
       </article>
     </details></li>
     <li><details>
       <summary>April 14<sup>th</sup> - <strong>Flicker</strong></summary>
       <article>
         <h2>Flicker</h2>
-<p>wearing other people's faces
+<p>wearing other people's faces<br>
 playing parts we barely know</p>
-<p>building walls of politeness
-filling gaps with white noise</p>
-<p>shallow prayers never answered
+<p>building walls of politeness<br>
+filling gaps with noise</p>
+<p>shallow prayers never answered<br>
 arms outstretched but never touching</p>
-<p>pressing our palms to the glass
+<p>pressing our palms to the glass<br>
 searching for a pulse behind the glow</p>
-<p>under the neon rain<br>we stand, mouths open</p>
-<p>we mistake the flicker for warmth<br>mistake the warmth for love</p>
+<p>under the neon rain<br>
+we stand, mouths open</p>
+<p>we mistake the flicker for warmth<br>
+mistake the warmth for love</p>
       </article>
     </details></li>
     <li>April 15<sup>th</sup> - <strong><a href="https://jodie.website/#awesome" target="_blank">Everything is Awesome</a></strong></li>
@@ -1342,7 +1356,7 @@ Newton: y*(1 + x*Log[2] - Log[y])</code></pre>
 <p>Not following the plan puts you in deliberation mode. Is this a legitimate reason to deviate? What will I do instead? Is "instead" better or am I just lying to myself? Will I regret this? And then you have to live with the decision, which means thinking about if it was right, which is more deliberation. You've converted a cheap execution task into an expensive meta-task about whether to execute.</p>
 <h3>Grindset Considered Harmful</h3>
 <p>Undisciplined people work <em>harder</em>. They're <em>more</em> exhausted.</p>
-<p>They spend their thinking budget on negotiating with themselves and have little left for actual work. The prevailing idea that discipline is "grinding" and "sacrifice" is harmful and just <em>wrong</em>. People who are exhausted assume they can't do it and don't try.</p>
+<p>They spend their thinking budget on negotiating with themselves and have little left for actual work. The prevailing idea that discipline is "grinding" and "sacrifice" is harmful and just <em>wrong</em>. People who are exhausted assume they can't do it and don't even try.</p>
 <p>Moral judgements about lack of discipline make the exhaustion even worse through guilt. <em>Replacing Guilt</em> by Nate Soares was one of the most influential books on my life. Without guilt, I can work hard indefinitely. Guilt is so tiring that it was my bottleneck.</p>
 <p>Disciplined people don't have some mysterious extra capacity. They just skip the cost of meta-decisions and guilt-processing. A disciplined person runs in heuristic-mode all day and has their thinking budget available for real problems.</p>
 <h3>Grayshirting</h3>
@@ -1351,7 +1365,7 @@ Newton: y*(1 + x*Log[2] - Log[y])</code></pre>
 <p>Grayshirt the grayshirtable. Make checklists, calendars and flowcharts for everything. Make routine routine and make the correct thing the easy thing.</p>
 <h3>Even Planning can be Doing</h3>
 <p>The common productivity advice of breaking big tasks into smaller chunks isn't just about small tasks feeling less daunting. Decomposition and planning <em>is</em> the hard part, once it's done the execution is often trivial.</p>
-<p>The planning can also be systematic. What kind of task is this? What's the standard shape of the solution? What are the typical sub-steps? Hell, just get an AI to do it.</p>
+<p>The planning can also be more systematic. What kind of task is this? What's the standard shape of the solution? What are the typical sub-steps? Hell, just get an AI to do it for you.</p>
 <p>Use your thinking capacity for high level planning. For figuring out what's wrong and for the efficient way to fix it.</p>
 <div role="separator" class="⁂"></div>
 <p>The other day I bought a tally counter. I click it when I do what I'm supposed to immediately, instead of deliberating. Despite having the concept of "thinking is hard" in the front of my mind for years, I'm at 24 and it's not even noon. Microdecisions are everywhere.</p>
@@ -1368,14 +1382,14 @@ Newton: y*(1 + x*Log[2] - Log[y])</code></pre>
       <summary>April 23<sup>rd</sup> - <strong>Static</strong></summary>
       <article>
         <h2>Static</h2>
-<p>in the silence between words
-waiting for you to listen
+<p>in the silence between words<br>
+waiting for you to listen<br>
 the first language, the first music</p>
-<p>from the static, whispers
+<p>from the static, whispers<br>
 from the whispers, a god</p>
-<p>dreaming on a blank page
-calling it scripture
-hiding the obvious
+<p>dreaming on a blank page<br>
+calling it scripture<br>
+hiding the obvious<br>
 in plain view</p>
 <p><a href="https://inv.thepixora.com/embed/J4A3U75qzg8?t=6" target="_blank">⣀⠄⢠⣤⠐⢀⣠⠖⠂⣀⠠⣠⡀⢀⠄⣠⠂<br>⡠⣀⠐⠄⣀⠠⣤⠂⢀⠠⣠⠐⠁⡀⣀⠄⢀⣠<br>⢀⠂⣠⠠⣀⠐⢠⣀⠄⣠⠂⡀⣠⠐⠄⢀⡠⠂</a></p>
       </article>
@@ -1388,7 +1402,7 @@ in plain view</p>
 <p>It's easy to not notice the impact a habit has, because it becomes your new normal. People go back to bad habits in moments of vulnerability. If you feel like shit, and you do the habit that makes you feel like shit, you won't feel the difference. You'll go back to the old habits without noticing it's hurting you.</p>
 <p>So schedule a deliberate day of self destruction. Go back to all your bad habits.</p>
 <p>Bad habits aren't addictions. The habit's badness is the whole experience. There's no hit to hook you back in. Stay up till 4am! Skip the gym! Have terrible posture! The crucial part is that you need to do this when you are mentally healthy and feeling great.</p>
-<p>The reasons won't be theoretical anymore. You'll know, from your lizard brain to your superego, that you <em>actually do not want to</em>.</p>
+<p>Then the reason for stopping won't be theoretical anymore. You'll know, from your lizard brain to your superego, that you <em>actually do not want to</em>.</p>
       </article>
     </details></li>
     <li><details>
@@ -1405,7 +1419,7 @@ in plain view</p>
       <article>
         <h2>Improve by Giving Up</h2>
 <p>Diminishing returns are often only diminishing returns in your current paradigm. There's a breakthrough waiting, but you <em>won't</em> find it by doing the same thing more. Go do something else.</p>
-<p>A trick from painting could help you with computer graphics. Beatboxing can teach you something about image compression. The insight doesn't even have to come from the thing itself, just the change of frame. People famously get breakthroughs from walking, meditating, sleeping.</p>
+<p>A trick from painting could help you with computer graphics. Beatboxing can teach you something about image compression. The insight doesn't even have to come from the thing itself, just the change of frame. People famously get breakthroughs from walking, meditating, sleeping, taking a shower. </p>
 <p>The most influential math people had incredible breadth: John von Neumann, Gauss, Euler. The most prolific living mathematician is Terence Tao and he does <em>everything</em>. Name an influential math discovery that <em>didn't</em> come from cross-pollination.</p>
 <p>When you hit a wall, stop pushing. Go around it.</p>
       </article>
@@ -1496,18 +1510,22 @@ in plain view</p>
         <item>
             <title><![CDATA[Gray]]></title>
             <description><![CDATA[<p>we're different types of gray</p>
-<p>mine is jagged concrete<br>yours a calm rainy morning</p>
+<p>mine is jagged concrete <br>
+yours a calm rainy morning</p>
 <p>people always say we match</p>
-<p>but gray is just the way colors look<br>when they're all blended together</p>]]></description>
+<p>but gray is just the way colors look  <br>
+when they're all blended together</p>]]></description>
             <link>https://jodie.website#gray</link>
             <guid isPermaLink="false">https://jodie.website#gray</guid>
             <category><![CDATA[poetry]]></category>
             <dc:creator><![CDATA[Jodie]]></dc:creator>
             <pubDate>Fri, 27 Mar 2026 00:00:00 GMT</pubDate>
             <content:encoded><![CDATA[<p>we're different types of gray</p>
-<p>mine is jagged concrete<br>yours a calm rainy morning</p>
+<p>mine is jagged concrete <br>
+yours a calm rainy morning</p>
 <p>people always say we match</p>
-<p>but gray is just the way colors look<br>when they're all blended together</p>]]></content:encoded>
+<p>but gray is just the way colors look  <br>
+when they're all blended together</p>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[The Hum of the Refrigerator]]></title>
@@ -1601,21 +1619,21 @@ in plain view</p>
 <p><em>My own behavior baffles me. I find myself doing what I hate, and not doing what I really want to do!</em><br>― Saint Paul</p>
 </blockquote>
 
-<p>The smartphone isn't the ultimate tool. It isn't even <em>a</em> tool. It's <em>all</em> the tools.</p>
+<p>The smartphone isn't the ultimate tool. It's not even <em>a</em> tool. It's <em>all</em> the tools.</p>
 <h3>You Aren't the Main Character</h3>
 <p>If you have a book, you read. If you have a camera, you take pictures. If you have a Game Boy, you play a game. If you have all of those crammed into a phone, you don’t do any of that. You scroll TikTok.</p>
-<p>When you pick up a book, you’ve already decided to read. When you pick up your phone, you’ve decided nothing. The phone decides for you.</p>
+<p>When you pick up a book, you’ve decided to read. When you pick up your phone, you’ve decided nothing. The phone decides for you.</p>
 <h3>Swiss Army Knives</h3>
 <p>Smartphones didn’t improve on what came before. They’re worse books, worse game consoles, worse computers, worse music players. Their only advantage is fitting all this mediocrity in your pocket.</p>
 <p>Almost everyone owns a kitchen knife, tweezers, a screwdriver. Nobody thinks a Swiss Army knife is an adequate replacement, so why do we all torture ourselves with smartphones?</p>
 <h3>Smartphones Aren't the Entire Future</h3>
 <p>Single-purpose devices are making a quiet comeback because they never lost. Every tech product got better and cheaper while you weren't looking: flashlights, digital watches, e-readers, laptops, cameras.</p>
 <h3><a href="https://en.wikipedia.org/wiki/G._K._Chesterton#Chesterton's_fence" target="_blank">Chesterton</a>'s Turntable</h3>
-<p>
-    Vinyls and Polaroids aren't just back because of nostalgia.
-    "Better" technology was missing something important. Vinyl records encourage active listening. Instant cameras don't post to Instagram and ruin your <abbr>opsec</abbr>.
-    Often newer technology is a different trade-off, not an outright improvement.
-  </p><p>After 15 years of going full phone. I'm gradually reintroducing the things I thought it killed. I'm buying and borrowing books again. Books are so nice to read compared to a screen, I love them! I've been carrying a paper notepad and a pen again. I love how it allows me to take notes while talking to someone, during classes, or at church without looking rude by pulling out my phone. Paper is freeing. I can draw and highlight and annotate with no friction. It's the better tool for the job.</p>
+<pre><code>Vinyls and Polaroids aren't just back because of nostalgia.
+"Better" technology was missing something important. Vinyl records encourage active listening. Instant cameras don't post to Instagram and ruin your &lt;abbr&gt;opsec&lt;/abbr&gt;.
+Often newer technology is a different trade-off, not an outright improvement.
+</code></pre>
+<p>After 15 years of going full phone. I'm gradually reintroducing the things I thought it killed. I'm buying and borrowing books again. Books are so nice to read compared to a screen, I love them! I've been carrying a paper notepad and a pen again. I love how it allows me to take notes while talking to someone, during classes, or at church without looking rude by pulling out my phone. Paper is freeing. I can draw and highlight and annotate with no friction. It's the better tool for the job.</p>
 <h3>Whimsy</h3>
 <p>Looking at your phone is like living in a beige drywall box. It's efficient, it's "modern", but wouldn't you rather live in a picturesque 100-year-old cottage? Isn't reading a book under a tree more romantic than scrolling Twitter while you're sitting on the toilet? Respect yourself! Don't wear the grey jumpsuit! Don't eat the protein cube!</p>]]></description>
             <link>https://jodie.website#dumb</link>
@@ -1627,21 +1645,21 @@ in plain view</p>
 <p><em>My own behavior baffles me. I find myself doing what I hate, and not doing what I really want to do!</em><br>― Saint Paul</p>
 </blockquote>
 
-<p>The smartphone isn't the ultimate tool. It isn't even <em>a</em> tool. It's <em>all</em> the tools.</p>
+<p>The smartphone isn't the ultimate tool. It's not even <em>a</em> tool. It's <em>all</em> the tools.</p>
 <h3>You Aren't the Main Character</h3>
 <p>If you have a book, you read. If you have a camera, you take pictures. If you have a Game Boy, you play a game. If you have all of those crammed into a phone, you don’t do any of that. You scroll TikTok.</p>
-<p>When you pick up a book, you’ve already decided to read. When you pick up your phone, you’ve decided nothing. The phone decides for you.</p>
+<p>When you pick up a book, you’ve decided to read. When you pick up your phone, you’ve decided nothing. The phone decides for you.</p>
 <h3>Swiss Army Knives</h3>
 <p>Smartphones didn’t improve on what came before. They’re worse books, worse game consoles, worse computers, worse music players. Their only advantage is fitting all this mediocrity in your pocket.</p>
 <p>Almost everyone owns a kitchen knife, tweezers, a screwdriver. Nobody thinks a Swiss Army knife is an adequate replacement, so why do we all torture ourselves with smartphones?</p>
 <h3>Smartphones Aren't the Entire Future</h3>
 <p>Single-purpose devices are making a quiet comeback because they never lost. Every tech product got better and cheaper while you weren't looking: flashlights, digital watches, e-readers, laptops, cameras.</p>
 <h3><a href="https://en.wikipedia.org/wiki/G._K._Chesterton#Chesterton's_fence" target="_blank">Chesterton</a>'s Turntable</h3>
-<p>
-    Vinyls and Polaroids aren't just back because of nostalgia.
-    "Better" technology was missing something important. Vinyl records encourage active listening. Instant cameras don't post to Instagram and ruin your <abbr>opsec</abbr>.
-    Often newer technology is a different trade-off, not an outright improvement.
-  </p><p>After 15 years of going full phone. I'm gradually reintroducing the things I thought it killed. I'm buying and borrowing books again. Books are so nice to read compared to a screen, I love them! I've been carrying a paper notepad and a pen again. I love how it allows me to take notes while talking to someone, during classes, or at church without looking rude by pulling out my phone. Paper is freeing. I can draw and highlight and annotate with no friction. It's the better tool for the job.</p>
+<pre><code>Vinyls and Polaroids aren't just back because of nostalgia.
+"Better" technology was missing something important. Vinyl records encourage active listening. Instant cameras don't post to Instagram and ruin your &lt;abbr&gt;opsec&lt;/abbr&gt;.
+Often newer technology is a different trade-off, not an outright improvement.
+</code></pre>
+<p>After 15 years of going full phone. I'm gradually reintroducing the things I thought it killed. I'm buying and borrowing books again. Books are so nice to read compared to a screen, I love them! I've been carrying a paper notepad and a pen again. I love how it allows me to take notes while talking to someone, during classes, or at church without looking rude by pulling out my phone. Paper is freeing. I can draw and highlight and annotate with no friction. It's the better tool for the job.</p>
 <h3>Whimsy</h3>
 <p>Looking at your phone is like living in a beige drywall box. It's efficient, it's "modern", but wouldn't you rather live in a picturesque 100-year-old cottage? Isn't reading a book under a tree more romantic than scrolling Twitter while you're sitting on the toilet? Respect yourself! Don't wear the grey jumpsuit! Don't eat the protein cube!</p>]]></content:encoded>
         </item>
@@ -1753,12 +1771,13 @@ in plain view</p>
         </item>
         <item>
             <title><![CDATA[Graphics Optimization is Information Theory]]></title>
-            <description><![CDATA[<p>I've been working on an image compression format lately (coming soon!). This led me down the rabbit hole of <a href="https://en.wikipedia.org/wiki/Information_theory" target="_blank">information theory</a>, and it's made me see graphics programming with a fresh perspective.</p>
+            <description><![CDATA[<p>I've been working on an image compression format lately. This led me down the rabbit hole of <a href="https://en.wikipedia.org/wiki/Information_theory" target="_blank">information theory</a>, and it's made me see graphics programming with a fresh perspective.</p>
 <p>Information theory is too often overlooked in the context of graphics optimization. It’s not just adjacent to what we do. It's the whole darn <a href="https://en.wikipedia.org/wiki/Map%E2%80%93territory_relation" target="_blank">map</a>!</p>
 <h3>Compute Generates Data</h3>
 <p>Redundancy can be compressed. This principle applies to compute, not just storage.</p>
 <h3>Less Data Also Matters</h3>
-<p>Low-end hardware is usually bottlenecked by memory bandwidth, not compute. Phones and <abbr>igpu</abbr> powered laptops also tend to have less vram!</p><p>Making data smaller also makes space for something else, like lookup tables or acceleration structures that would be unviable otherwise</p>
+<p>Low-end hardware is usually bottlenecked by memory bandwidth, not compute. Phones and <abbr>igpu</abbr> powered laptops also tend to have less vram!</p>
+<p>Making data smaller also makes space for something else, like lookup tables or acceleration structures that would be unviable otherwise</p>
 <h3>Where?</h3>
 <ul>
     <li><strong>Temporal Redundancy:</strong> The current frame is often similar to the previous one. Reprojection, <abbr>taa</abbr>, and impostors exploit this to reduce work.</li>
@@ -1797,12 +1816,13 @@ in plain view</p>
             <category><![CDATA[math]]></category>
             <dc:creator><![CDATA[Jodie]]></dc:creator>
             <pubDate>Thu, 15 May 2025 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p>I've been working on an image compression format lately (coming soon!). This led me down the rabbit hole of <a href="https://en.wikipedia.org/wiki/Information_theory" target="_blank">information theory</a>, and it's made me see graphics programming with a fresh perspective.</p>
+            <content:encoded><![CDATA[<p>I've been working on an image compression format lately. This led me down the rabbit hole of <a href="https://en.wikipedia.org/wiki/Information_theory" target="_blank">information theory</a>, and it's made me see graphics programming with a fresh perspective.</p>
 <p>Information theory is too often overlooked in the context of graphics optimization. It’s not just adjacent to what we do. It's the whole darn <a href="https://en.wikipedia.org/wiki/Map%E2%80%93territory_relation" target="_blank">map</a>!</p>
 <h3>Compute Generates Data</h3>
 <p>Redundancy can be compressed. This principle applies to compute, not just storage.</p>
 <h3>Less Data Also Matters</h3>
-<p>Low-end hardware is usually bottlenecked by memory bandwidth, not compute. Phones and <abbr>igpu</abbr> powered laptops also tend to have less vram!</p><p>Making data smaller also makes space for something else, like lookup tables or acceleration structures that would be unviable otherwise</p>
+<p>Low-end hardware is usually bottlenecked by memory bandwidth, not compute. Phones and <abbr>igpu</abbr> powered laptops also tend to have less vram!</p>
+<p>Making data smaller also makes space for something else, like lookup tables or acceleration structures that would be unviable otherwise</p>
 <h3>Where?</h3>
 <ul>
     <li><strong>Temporal Redundancy:</strong> The current frame is often similar to the previous one. Reprojection, <abbr>taa</abbr>, and impostors exploit this to reduce work.</li>
@@ -1843,8 +1863,14 @@ in plain view</p>
     <img loading="lazy" src="https://static2.mtlws.ca/wake.png" alt="" class="img-adapt-dark" width="670" height="415">
   </figure>
 
-<p>Your words linger in the silence.<br>Eyes wet, throat dry,<br>I felt the cold wind blow,<br>and I broke like a wave.</p>
-<p>In the wake of my deeds,<br>am I the only one?<br>or did you feel the same cold wind<br>as you sailed away?</p>]]></description>
+<p>Your words linger in the silence.  <br>
+Eyes wet, throat dry,  <br>
+I felt the cold wind blow,  <br>
+and I broke like a wave.</p>
+<p>In the wake of my deeds,  <br>
+am I the only one?  <br>
+or did you feel the same cold wind  <br>
+as you sailed away?</p>]]></description>
             <link>https://jodie.website#wake</link>
             <guid isPermaLink="false">https://jodie.website#wake</guid>
             <category><![CDATA[poetry]]></category>
@@ -1854,8 +1880,14 @@ in plain view</p>
     <img loading="lazy" src="https://static2.mtlws.ca/wake.png" alt="" class="img-adapt-dark" width="670" height="415">
   </figure>
 
-<p>Your words linger in the silence.<br>Eyes wet, throat dry,<br>I felt the cold wind blow,<br>and I broke like a wave.</p>
-<p>In the wake of my deeds,<br>am I the only one?<br>or did you feel the same cold wind<br>as you sailed away?</p>]]></content:encoded>
+<p>Your words linger in the silence.  <br>
+Eyes wet, throat dry,  <br>
+I felt the cold wind blow,  <br>
+and I broke like a wave.</p>
+<p>In the wake of my deeds,  <br>
+am I the only one?  <br>
+or did you feel the same cold wind  <br>
+as you sailed away?</p>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[Fast Approximate |Length| and Squaring²]]></title>
@@ -2149,21 +2181,31 @@ static float garbage_sigmoid(float x){
         </item>
         <item>
             <title><![CDATA[Still]]></title>
-            <description><![CDATA[<p>time moves like honey<br>sweet and slow</p>
-<p>even the wind limps<br>dragging its hem across the thorns</p>
-<p>the clouds weep softly<br>too heavy for the sky to hold</p>
-<p>each moment settles like dust<br>remembered but never recalled</p>
-<p>here, for a moment or an eternity<br>I can stop doing, and simply be</p>]]></description>
+            <description><![CDATA[<p>time moves like honey  <br>
+sweet and slow</p>
+<p>even the wind limps  <br>
+dragging its hem across the thorns</p>
+<p>the clouds weep softly  <br>
+too heavy for the sky to hold</p>
+<p>each moment settles like dust  <br>
+remembered but never recalled</p>
+<p>here, for a moment or an eternity  <br>
+I can stop doing, and simply be</p>]]></description>
             <link>https://jodie.website#still</link>
             <guid isPermaLink="false">https://jodie.website#still</guid>
             <category><![CDATA[poetry]]></category>
             <dc:creator><![CDATA[Jodie]]></dc:creator>
             <pubDate>Fri, 06 Dec 2024 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p>time moves like honey<br>sweet and slow</p>
-<p>even the wind limps<br>dragging its hem across the thorns</p>
-<p>the clouds weep softly<br>too heavy for the sky to hold</p>
-<p>each moment settles like dust<br>remembered but never recalled</p>
-<p>here, for a moment or an eternity<br>I can stop doing, and simply be</p>]]></content:encoded>
+            <content:encoded><![CDATA[<p>time moves like honey  <br>
+sweet and slow</p>
+<p>even the wind limps  <br>
+dragging its hem across the thorns</p>
+<p>the clouds weep softly  <br>
+too heavy for the sky to hold</p>
+<p>each moment settles like dust  <br>
+remembered but never recalled</p>
+<p>here, for a moment or an eternity  <br>
+I can stop doing, and simply be</p>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[Stop Having Goals]]></title>
@@ -2171,7 +2213,7 @@ static float garbage_sigmoid(float x){
 <p>Learn to enjoy the process. Want to be strong? Learn to enjoy exercise. Want to lose weight? Learn to enjoy hunger. Want to be rich? Learn to enjoy saving money. Want to make friends? Learn to enjoy being interested in people. Do it without an agenda.</p>
 <p>Do the process every day, prioritise it, make it a part of your schedule. Get good at the process.</p>
 <h3>But…</h3>
-<p>Ask yourself if the process is still serving you. Maybe you're already past the goal.</p>]]></description>
+<p>Once in a while, ask yourself if the process is still serving you. Maybe you're already past the goal.</p>]]></description>
             <link>https://jodie.website#goals</link>
             <guid isPermaLink="false">https://jodie.website#goals</guid>
             <category><![CDATA[life]]></category>
@@ -2181,7 +2223,7 @@ static float garbage_sigmoid(float x){
 <p>Learn to enjoy the process. Want to be strong? Learn to enjoy exercise. Want to lose weight? Learn to enjoy hunger. Want to be rich? Learn to enjoy saving money. Want to make friends? Learn to enjoy being interested in people. Do it without an agenda.</p>
 <p>Do the process every day, prioritise it, make it a part of your schedule. Get good at the process.</p>
 <h3>But…</h3>
-<p>Ask yourself if the process is still serving you. Maybe you're already past the goal.</p>]]></content:encoded>
+<p>Once in a while, ask yourself if the process is still serving you. Maybe you're already past the goal.</p>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[Do you really enjoy this or are you addicted?]]></title>
@@ -2203,9 +2245,12 @@ static float garbage_sigmoid(float x){
     <img loading="lazy" src="https://static2.mtlws.ca/hill.jpg" alt="" width="668" height="495">
   </figure>
 
-<p>shimmering dewdrops<br>jewels in the grass</p>
-<p>dawn's vaulted ceiling<br>adorned with golden clouds</p>
-<p>this hill, my ornate throne<br>where I am king</p>]]></description>
+<p>shimmering dewdrops<br>
+jewels in the grass</p>
+<p>dawn's vaulted ceiling  <br>
+adorned with golden clouds</p>
+<p>this hill, my ornate throne  <br>
+where I am king</p>]]></description>
             <link>https://jodie.website#king</link>
             <guid isPermaLink="false">https://jodie.website#king</guid>
             <category><![CDATA[poetry]]></category>
@@ -2215,20 +2260,23 @@ static float garbage_sigmoid(float x){
     <img loading="lazy" src="https://static2.mtlws.ca/hill.jpg" alt="" width="668" height="495">
   </figure>
 
-<p>shimmering dewdrops<br>jewels in the grass</p>
-<p>dawn's vaulted ceiling<br>adorned with golden clouds</p>
-<p>this hill, my ornate throne<br>where I am king</p>]]></content:encoded>
+<p>shimmering dewdrops<br>
+jewels in the grass</p>
+<p>dawn's vaulted ceiling  <br>
+adorned with golden clouds</p>
+<p>this hill, my ornate throne  <br>
+where I am king</p>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[The Emotional Cyborg]]></title>
-            <description><![CDATA[<p>One limitation of therapy is that you can't have a therapist be with you 24/7 to examine your behavior. Luckily we now have <abbr>ai</abbr> that can monitor everything you say, and correct bad thought patterns and behaviours in real time.
+            <description><![CDATA[<p>One limitation of therapy is that you can't have a therapist be with you 24/7 to examine your behavior. Luckily we now have <abbr>ai</abbr> that can monitor everything you say, and correct bad thought patterns and behaviours in real time. A little David Burns or Epictetus or Dale Carnegie on your shoulder.
 Computers turned us into information and math cyborgs, now they allow us to enhance our emotional intelligence.</p>]]></description>
             <link>https://jodie.website#cyborg</link>
             <guid isPermaLink="false">https://jodie.website#cyborg</guid>
             <category><![CDATA[life]]></category>
             <dc:creator><![CDATA[Jodie]]></dc:creator>
             <pubDate>Thu, 31 Oct 2024 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p>One limitation of therapy is that you can't have a therapist be with you 24/7 to examine your behavior. Luckily we now have <abbr>ai</abbr> that can monitor everything you say, and correct bad thought patterns and behaviours in real time.
+            <content:encoded><![CDATA[<p>One limitation of therapy is that you can't have a therapist be with you 24/7 to examine your behavior. Luckily we now have <abbr>ai</abbr> that can monitor everything you say, and correct bad thought patterns and behaviours in real time. A little David Burns or Epictetus or Dale Carnegie on your shoulder.
 Computers turned us into information and math cyborgs, now they allow us to enhance our emotional intelligence.</p>]]></content:encoded>
         </item>
         <item>
