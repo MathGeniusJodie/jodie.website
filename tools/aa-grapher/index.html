@@ -295,8 +295,8 @@ const CREATOR_FLAG = {
   'StepFun': '🇨🇳',
   'Tencent': '🇨🇳',
   'Xiaomi': '🇨🇳',
-  'Z AI': '🇨🇳',
-  'xAI': '🇺🇸',
+  'SpaceXAI': '🇺🇸',
+  'Z.ai': '🇨🇳',
 };
 const FLAG_COUNTRY = {
   '🇺🇸': 'United States', '🇨🇳': 'China', '🇫🇷': 'France',
@@ -488,7 +488,7 @@ const LB_METRICS = FIELDS.filter(f => !LB_SKIP.has(f.name))
 const Q_ID = NAME_TO_ID['intelligence_index'];
 const LB_PARETO = [
   { label: 'Price / Quality', cost: NAME_TO_ID['intelligence_index_cost_answer'] },
-  { label: 'Speed / Quality', cost: NAME_TO_ID['end_to_end_time'] },
+  { label: 'Speed / Quality', cost: NAME_TO_ID['intelligence_index_time_per_task'] },
 ];
 
 function renderLeaderboard(rows) {
